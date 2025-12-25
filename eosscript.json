@@ -1,0 +1,43 @@
+{
+  "pages": {
+    "start": [
+      {
+        "say": {
+          "label": "<p>This is the Ofilline Eos Template</p>"
+        }
+      },
+      {
+        "say": {
+          "label": "<p>Replace eosscript.json with your tease JSON</p>"
+        }
+      },
+      {
+        "say": {
+          "label": "<p>Edit config.ini and edit the title and author entries to match you.</p>"
+        }
+      },
+      {
+        "say": {
+          "label": "<p>Change icon.png to something that matches your tease.</p>"
+        }
+      },
+      {
+        "say": {
+          "label": "<p>Readthe TEMPLATE_USE_README.txt for more details.<br>(Indyc may know more.)</p>"
+        }
+      },
+      {
+        "say": {
+          "label": "<p>Be kind. ;)</p>"
+        }
+      }
+    ]
+  },
+  "init": "",
+  "modules": {},
+  "files": {},
+  "galleries": {},
+  "editor": {
+    "recentImages": []
+  }
+}
